@@ -1,0 +1,36 @@
+# Google Cloud Platform Services
+
+## 1. Google Compute Engine
+Google Compute Engine provides virtual machines to run applications and workloads.
+
+**Features:**
+- Virtual machine creation
+- Flexible computing resources
+- Scalable infrastructure
+
+## 2. Google Cloud Storage
+Google Cloud Storage is used to store and retrieve data securely.
+
+**Features:**
+- Object storage
+- Data backup
+- Scalable storage
+
+## 3. Google Cloud IAM
+Identity and Access Management controls access to Google Cloud resources.
+
+**Features:**
+- User authentication
+- Role-based access control
+- Permission management
+
+## 4. Google Cloud Networking
+Google Cloud Networking connects cloud resources securely.
+
+**Features:**
+- Virtual Private Cloud (VPC)
+- Firewall rules
+- Network management
+
+## 5. Conclusion
+Google Cloud Platform provides reliable, scalable, and secure cloud services for modern applications.
